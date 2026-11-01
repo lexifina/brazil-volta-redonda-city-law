@@ -1,0 +1,17 @@
+{
+ "folder": "brazil-volta-redonda-city-law",
+ "host": "sapl.voltaredonda.rj.leg.br",
+ "city": "Volta Redonda",
+ "uf": "RJ",
+ "code": "BR-RJ-VOLTA-REDONDA",
+ "slug": "brazil-volta-redonda-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "voltaredonda.rj.leg.br",
+ "norma": 5735,
+ "ta": 4,
+ "lom_date": "1990-04-05",
+ "lom_year": 1990,
+ "lom_label": "Lei Orgânica do Município de Volta Redonda, de 5 de abril de 1990",
+ "lom_title": "Lei Orgânica do Município de Volta Redonda",
+ "laws": true
+}
