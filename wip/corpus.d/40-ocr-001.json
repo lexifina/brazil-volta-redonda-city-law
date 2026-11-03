@@ -1,0 +1,367 @@
+{
+ "country": {
+  "code": "BR-RJ-VOLTA-REDONDA",
+  "name": "Volta Redonda",
+  "slug": "brazil-volta-redonda-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Volta Redonda (SAPL)",
+   "email": "sapl@voltaredonda.rj.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Volta Redonda, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.voltaredonda.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Volta Redonda, SAPL: scanned PDFs of municipal laws, read by OCR",
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-03",
+   "licence": "Texts: Câmara Municipal de Volta Redonda, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.voltaredonda.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part, read by OCR (Tesseract 5.4.0); each marked \"Text-source: OCR\" and spot-checked."
+  }
+ ],
+ "laws": {
+  "lei-2026-06890": {
+   "label": "Lei nº 6.890, de 1 de outubro de 2026",
+   "title": "Denomina \"Banco de Reservas Sebastião Gonçalves Leite (Tatu)\" espaço integrante da sede da Associação Esporte Clube Lazer 300, localizada no Bairro Santa Cruz",
+   "kind": "law",
+   "enacted": "2026-10-01",
+   "published": null,
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/10495",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06834": {
+   "label": "Lei nº 6.834, de 15 de junho de 2026",
+   "title": "Dispõe sobre a denominação da Rua Paralela à linha férrea, com saída para a Rua lateral, no Bairro Santo Agostinho, no Município de Volta Redonda - \"Rua Jorge Guimarães\"",
+   "kind": "law",
+   "enacted": "2026-06-15",
+   "published": null,
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/10314",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06667": {
+   "label": "Lei nº 6.667, de 15 de setembro de 2025",
+   "title": "Denomina-se Mário José Antunes o escadão localizado na Avenida Santa Rosa, Bairro Jardim Belmonte",
+   "kind": "law",
+   "enacted": "2025-09-15",
+   "published": null,
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9949",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06599": {
+   "label": "Lei nº 6.599, de 28 de abril de 2025",
+   "title": "Denomina \"Servidão Ademir Garcia - Bico Doce\", que liga a Rua 6 à Rua 6 B, entre o n° 679 e n° 719, Bairro Belo Horizonte",
+   "kind": "law",
+   "enacted": "2025-04-28",
+   "published": null,
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9789",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06595": {
+   "label": "Lei nº 6.595, de 25 de abril de 2025",
+   "title": "Cria novas cadeiras de segmentos culturais no Conselho Municipal de Política Cultural do Município de Volta Redonda. - Altera a Lei Municipal nº 5.078/2014",
+   "kind": "law",
+   "enacted": "2025-04-25",
+   "published": null,
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06550": {
+   "label": "Lei nº 6.550, de 19 de fevereiro de 2025",
+   "title": "Altera a Lei Municipal nº 1.412/76. - Hospedagem de motel, Flat/Apart-Hotel, haverá uma vaga, seja em edificação de tipo unifamiliar, multifamiliar ou de uso misto.",
+   "kind": "law",
+   "enacted": "2025-02-19",
+   "published": null,
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9716",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-06890",
+   "short": "Lei 6890/2026",
+   "title": "Lei nº 6.890, de 1 de outubro de 2026",
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/10495",
+   "first_law": "lei-2026-06890",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-01",
+     "source_url": "https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf",
+     "sha256": "51f040237a0fc14db309e707633803415e94a65c67d5295b1e2cfbb686c34a00",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\n# LEI MUNICIPAL Nº 6.890 Projeto de Lei nº 145/2026 de autoria do Vereador Renan Teixeira e Cury e coautoria dos Vereadores: Luciano de Souza Portes e Vair de Oliveira Moura Denomina \"Banco de Reservas Sebastião Gonçalves Leite (Tatu)\" espaço integrante da sede da Associação Esporte Clube Lazer 300, localizada no Bairro Santa Cruz.\nA CÂMARA MUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os $$ 1º e 8º do Artigo 60 da Lei Orgânica do Município, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 1º Denomina \"Banco de Reservas Sebastião Gonçalves Leite (Tatu)\" o banco de reservas destinado à equipe visitante, integrante da sede da Associação Esporte Clube Lazer 300, localizada na Avenida Agmar Lopes Correa, fundos 402, Etapa 3, no Bairro Santa Cruz, neste Município.\nParágrafo único. O banco de reservas objeto desta Lei corresponde ao espaço destinado à equipe visitante, sendo distinto do banco de reservas destinado à equipe mandante.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 3º Revogam-se as disposições em contrário.\nVolta Redonda, 1º de outubro de 2026.\nPfesidente DEx'pls.\n6490 ANNA 46) VR EM DESTAQUE DURO OFICIAL DO MUNICIPIO DE VOLTA REDONDA 08 de outubro de 2026 - Edição Nº 2455 SERVIÇO AUTÔNOMO DE ÁGUA E ESGOTO SAAE TERMO ADITIVO - | AO CONTRATO ADMINISTRATIVO Nº 90/2024 CONTRATANTE: SERVIÇO AUTÔNOMO DE ÁGUAE ESGOTO DE VOLTA REDONDA CONTRATADO: TEKNOGEAINDÚSTRIAE COMÉRCIO DE SISTEMAS DE GEREN ATO ADMINISTRATIVO: Processo Administrativo Nº 430/2024 OBJETO: RENOVAÇÃO CONTRATAUL POR MAIS 24 MESES PRAZO: 24 (Vinte e Quatro) meses, contados de 19/11/2026 a 19/11/2028.\nDATA: 08/10/2026 TERMO ADITIVO - | AO CONTRATO ADMINISTRATIVO Nº 75/2024 CONTRATANTE: SERVIÇO AUTÔNOMO DE ÁGUA E ESGOTO DE VOLTA REDONDA CONTRATADO: ELECTRIC CONSULTORIAE SERVIÇOS SOCIEDADE SIMPLES ATO ADMINISTRATIVO: Processo Administrativo Nº 367/2024 OBJETO: ARENOVAÇÃO DO CONTRATO ORIGINAL POR MAIS 24 MESES PRAZO: 24 (Vinte e Quatro) meses, contados de 08/10/2026 a 08/10/2028.\nDATA: 08/10/2026 TERMO ADITIVO - | AO CONTRATO ADMINISTRATIVO Nº 68/2025 CONTRATANTE: SERVIÇO AUTÔNOMO DE ÁGUAE ESGOTO DE VOLTA REDONDA CONTRATADO: MERCADO TEM TUDO RECEPÇÕES BUFFET LTDA ATO ADMINISTRATIVO: Processo Administrativo Nº 3001000000516/2025 OBJETO: A RENOVAÇÃO DO CONTRATO POR MAIS 12 (DOZE) MESES PRAZO: 12 (Doze) meses, contados de 08/11/2026 a 08/11/2027.\nDATA: 08/10/2026 CONTRATO ADMINISTRATIVO Nº 79/2026 CONTRATANTE: SERVIÇO AUTÔNOMO DE ÁGUAE ESGOTO DE VOLTA REDONDA CONTRATADO: UNIMED DE VOLTA REDONDA COOPERATIVADE TRABALHO MÉ ATO ADMINISTRATIVO: Processo Administrativo Nº 3002200000084/2025 OBJETO: CONTRATAÇÃO DE SERVIÇOS DE ASSISTÊNCIA MÉDICAE HOSPITALAR PLANO DE SAUDE COPARTICIPATIVO COLETIVO EMPRESARIAL PRAZO: 60 (Sessenta) meses, contados de 08/10/2026 a 08/10/2031.\nNOTADE EMPENHO: / VALOR TOTAL: R$ 34.954 .632,00 (Trinta e Quatro Milhões, Novecentos e Cinquenta e Quatro Mil, Seiscentos e Trinta e Dois Reais) FUNCIONAL PROGRAMÁTICAN* 45 01 17 122 2601 8114 3339039000000 1501 DATA: 08/10/2026 CMVR LEI MUNICIPAL Nº 6.890 Projeto de Lei nº 145/2026 de autoria do Vereador Renan Teixeira e Cury e coautoria dos Vereadores: Luciano de Souza Portes e Vair de Oliveira Moura CÂMARA MUNICIPAL DE VOLTA REDONDA PODER LEGISLATIVO Denomina \"Banco de Reservas Sebastião Gonçalves Leite (Tatu)\" espaço integrante da sede da Associação Esporte Clube Lazer 300, localizada no Bairro Santa Cruz.\nA CÂMARA MUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os $$ 1º e 8º do Artigo 60 da Lei Orgânica do Município, promulgo a seguinte Lei:\nArt. 1º Denomina \"Banco de Reservas Sebastião Gonçalves Leite (Tatu)\" o banco de reservas destinado à equipe visitante, integrante da sede da Associação Esporte Clube Lazer 300, localiza-da na Avenida Agmar Lopes Correa, fundos 402, Etapa 3, no Bairro Santa Cruz, neste Município.\nParágrafo único. O banco de reservas objeto desta Lei corresponde ao espaço destinado à equipe visitante, sendo distinto do banco de reservas destinado à equipe mandante.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nArt. 3º Revogam-se as disposições em contrário.\nVolta Redonda, 1º de outubro de 2026.\nNILTONALVES DE FARIA Presidente LEI MUNICIPAL Nº 6.891 Projeto de Lei nº 146/2026 de autoria do Vereador Renan Teixeira e Cury e coautoria dos Vereadores: Luciano de Souza Portes e Vair de Oliveira Moura Denomina \" Complexo Esportivo Valdiméa de Oliveira (Tia Néia)\" espaço integrante da sede da Associação Esporte Clube Lazer 300, localizada no Bairro Santa Cruz.\nACÂMARA MUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os $$ 1º e 8º do Artigo 60 da Lei Orgânica do Municipio, promulgo a seguinte Lei:\nArt. 1º Denomina \"Complexo Esportivo Valdiméa de Oliveira (Tia Néia)\" o Complexo Esportivo integrante da sede da Associação Esporte Clube Lazer 300, localizada na Avenida Agmar Lopes Correa, fundos 402, Etapa 3, no Bairro Santa Cruz, neste Município.\nArt. 2º Esta Lei entra em vigor na data da sua publicação.\nArt. 3º Revogam-se as disposições em contrário.\nVolta Redonda, 1º de outubro de 2026.\nNILTON ALVES DE FARIA Presidente LEI MUNICIPAL Nº 6.892 Projeto de Lei nº 147/2026 de autoria do Vereador Renan Teixeira e Cury e coautoria dos Vereadores: Luciano de Souza Portes e Vair de Oliveira Moura Denomina \"Área de Lazer Silvio Lúcio de Oliveira (Tio Bahia)\" espaço integrante da sede da Associação Esporte Clube Lazer 300, localizada no Bairro Santa Cruz.\nACÂMARAMUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os 88 1º e 8º do Artigo 80 da Lei Orgânica do Município, promulgo a seguinte Lei:\nArt. 1º Denomina \"Área de Lazer Sílvio Lúcio de Oliveira (Tio Bahia)\" a área de lazer integrante da sede da Associação Esporte Clube Lazer 300, localizada na Avenida Agmar Lopes Correa, fundos 402, Etapa 3, no Bairro Santa Cruz, neste Município.\nArt. 2º Esta Lei entra em vigor na data da sua publicação.\nArt. 3º Revogam-se as disposições em contrário.\nVolta Redonda, 1º de outubro de 2026.\nNILTONALVES DE FARIA Presidente LEI MUNICIPAL Nº 6.893 Projeto de Lei nº 247/2025 de autoria do Vereador Rodrigo Cezar Furtado de Almeida Dispõe sobre a criação de espaços sensoriais inclusivos em Praças e Parques Públicos do Município de Volta Redonda, destinados ao lazer e desenvolvimento de crianças com Transtorno do Espectro Autista (TEA) e outras deficiências sensoriais, autoriza a construção de uma Praça Sensorial Modelo, e dá outras providências.\nACÂMARA MUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os 88 1º e 8º do Artigo 60 da Lei Orgânica do Município, promulgo a seguinte Lei:\nArt. 1º Fica instituída a criação de Espaços Sensoriais Inclusivos em praças, parques e demais áreas públicas de lazer do Município de Volta Redonda, com o objetivo de proporcionar estímulos sensoriais adequados para o desenvolvimento, interação social e inclusão de crianças com Transtorno do Espectro Autista (TEA) e outras deficiências sensoriais.\nArt. 2º Os espaços sensoriais deverão conter, sempre que possível, atividades e brinquedos que estimulem os sentidos de forma terapêutica, como:\n| - paredes sensoriais com estímulos visuais, táteis, sonoros e olfativos;\nIl! - trilhas sensoriais com diferentes texturas e relevos;\nIll - brinquedos adaptados e áreas de escala de baixa altura;\nIV - painéis educativos e interativos;\nV - áreas de descanso com iluminação e sons suaves, adequadas à regularização sensorial.\nArt. 3º Aimplantação dos espaços sensoriais poderá ocorrer de forma gradativa, conforme disponibilidade orçamentária, priorizando bairros com maior fluxo de famílias e crianças.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 4º O Poder Executivo fica autorizado a construir uma Praça Sensorial Modelo, referência municipal em inclusão sensorial, com estrutura completa de equipamentos interativos, área de con-vivência familiar e elementos terapêuticos voltados ao desenvolvimento das crianças com TEA.\nParágrafo único. A Praça Sensorial Modelo servirá como padrão técnico para futuras implan-tações em outras regiões do município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 5º A Prefeitura poderá firmar parcerias com instituições de ensino, organizações sociais, voluntários e iniciativa privada para auxiliar na construção, manutenção e ações de estímulos nos espaços e na Praça Sensorial Modelo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 6º Os projetos arquitetônicos deverão observar normas de acessibilidade universal, segurança e inclusão, conforme legislação vigente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 7º O Executivo regulamentará esta Lei no prazo de até 90 (noventa) dias a contar da sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf\n---\nArt. 8º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 02 de outubro de 2026.\n"
+      }
+     },
+     "note": "Text-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10495/6890_0001.pdf. As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.890, de 1 de outubro de 2026; dated by its date (SAPL records no publication date). Read by OCR from the scanned PDF (2 of 2 pages; mean word confidence 94.1); OCR text may differ from the printed copy in single characters. Spot-check: 3 paragraphs read again by a second setting (tessdata_fast, --psm 6) agree 99.51% character for character (lowest 98.91%)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06834",
+   "short": "Lei 6834/2026",
+   "title": "Lei nº 6.834, de 15 de junho de 2026",
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/10314",
+   "first_law": "lei-2026-06834",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-15",
+     "source_url": "https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf",
+     "sha256": "169bcbdad6f0c1916139b5b04b69e634831ed1bcf24718fee31f73d073ee121d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf\n---\n# LEI MUNICIPAL Nº 6.834 Projeto de Lei nº 026/2026 de autoria do Vereador Rodrigo Cezar Furtado de Almeida Dispõe sobre a denominação da Rua Paralela à linha férrea, com saída para a Rua lateral, no Bairro Santo Agostinho, no Município de Volta Redonda.\nA CÂMARA MUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os $$ 1º e 8º do Artigo 60 da Lei Orgânica do Município, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf\n---\nArt. 1º Fica denominada \"Rua Jorge Guimarães\" a via pública paralela à linha férrea, com saída para a Rua Lateral, localizada no Bairro Santo Agostinho, no Município de Volta Redonda.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf\n---\nArt. 2º O Poder Executivo adotará as providências necessárias para a devida sinalização e comunicação oficial da denominação prevista nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf\n---\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 15 de junho de 2026.\nW---NILTON VES DE FARIA Presidente DEx/pfs.\n19 de junho de 2026 - Edição Nº 2377 48) VR EM DESTAQUE DIÁRIO OFICIAL DO MUNICIPIO DE VOLTA 47 À error ara o ACÂMARAMUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os $$ 1º e 8º do Artigo 60 da Lei Orgânica do Município, promulgo a seguinte Lei:\nArt. 1º Fica estabelecida, no âmbito do Municipio de Volta Redonda, a obrigatoriedade de aceitação, pelo Sindicato das Empresas de Transporte de Passageiros (SINDPASS) ou entidade que o substitua, de contas emitidas em nome de:\n| - pessoa física, desde que o endereço constante no documento corresponda à residência do requerente;\n11- parentes até o terceiro grau do requerente, desde que devidamente comprovado o grau de parentesco.\nArt. 2º Consideram-se documentos válidos para comprovação de residência:\n|- contas de consumo (água, luz, gás, internet, telefone fixo ou móvel);\n11- boletos bancários;\n111 - faturas de serviço público ou privado;\nIV - contrato de locação com firma reconhecida;\nV - outros documentos oficiais que contenham endereço completo e data de emissão não superior à 90 (noventa) dias.\nArt. 3º A comprovação do vínculo de parentesco será feita mediante:\n| - certidão de nascimento;\nIl - certidão de casamento;\nIl! - documento oficial que comprove parentesco até o terceiro grau;\nIV - declaração de residência assinada pelo titular da conta, acompanhada de documento oficial com foto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf\n---\nArt. 4º O SINDPASS deverá adequar seus regulamentos internos para cumprir o disposto nesta Lei no prazo máximo de 30 (trinta) dias a contar de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf\n---\nArt. 5º O descumprimento do disposto nesta Lei sujeitará o SINDPASS às sanções administra-tivas previstas na legislação municipal, sem prejuízo de outras medidas judiciais cabíveis.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf\n---\nArt. 6º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 15 de junho de 2026.\nNILTONALVES DE FARIA Presidente LEI MUNICIPAL Nº 6.833 Projeto de Lei nº 005/2026 de autoria da Vereadora Carla Passos Duarte Altera a redação do Art. 1-Ada Lei Municipal! n.º 2.321 de 30 de junho de 1988, para inclusão da pessoa acometida por Sindrome de Fibromialgia, nos termos da Lei Federal n.º 15,176 de 23 de julho de 2025, no Município de Volta Redonda.\nACÂMARA MUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os $$ 1º e 8º do Artigo 60 da Lei Orgânica do Município, promulgo a seguinte Lei:\nArt. 1º O texto do art. 1-A da Lei Municipal n.º 2.321 de 30 de junho de 1988 passa a vigorar com a seguinte redação:\n\"Art. 1-AFica concedida a gratuidade a todos os portadores de distrofias musculares, câncer, transplantados, em tratamento de hemodiálise, fibrose cística, portadores do vírus HIV e pessoa acometida por síndrome de fibromialgia, acompanhados de laudo médico\",\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nArt. 3º Revogam-se as disposições em contrário.\nVolta KGdONda, 196 de junho de 2026.\nNILTONALVES DE FARIA Presidente LEI MUNICIPAL Nº 6.834 Projeto de Lei nº 026/2026 de autoria do Vereador Rodrigo Cezar Furtado de Almeida Dispõe sobre a denominação da Rua Paralela à linha férrea, com saída para a Rua lateral, no Bairro Santo Agostinho, no Município de Volta Redonda.\nACÂMARA MUNICIPAL DE VOLTA REDONDA aprova e eu, em conformidade com os $$ 1º e 8º do Artigo 60 da Lei Orgânica do Município, promulgo a seguinte Lei:\nArt. 1º Fica denominada \"Rua Jorge Guimarães\" a via pública paralela à linha férrea, com saída para a Rua Lateral, localizada no Bairro Santo Agostinho, no Município de Volta Redonda.\nArt. 2º O Poder Executivo adotará as providências necessárias para a devida sinalização e comunicação oficial da denominação prevista nesta Lei.\nArt, 3º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 15 de junho de 2026, NILTONALVES DE FARIA Presidente ATO Nº 12.610 A Câmara Municipal de Volta Redonda, por sua Mesa Diretora, representada pelo Senhor Presidente e Primeiro Secretário, no uso de suas atribuições legais, Resolve:\nExonerar, a partir do dia 1º de junho do ano em curso, Lázaro Adelson Cândido, Matrícula 2832 ocupante do cargo de provimento em comissão de Assessor Parlamentar de Assuntos Externos Simbolo CC-3, do Quadro de Pessoal desta Casa, conforme solicitado no Processo Administrative nº VR-20.014-00000081/2026.\nVolta Redonda, 16 de junho de 2026.\n"
+      }
+     },
+     "note": "Text-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2026/10314/6834.pdf. As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.834, de 15 de junho de 2026; dated by its date (SAPL records no publication date). Read by OCR from the scanned PDF (2 of 2 pages; mean word confidence 93.6); OCR text may differ from the printed copy in single characters. Spot-check: 3 paragraphs read again by a second setting (tessdata_fast, --psm 6) agree 100.00% character for character (lowest 100.00%)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06667",
+   "short": "Lei 6667/2025",
+   "title": "Lei nº 6.667, de 15 de setembro de 2025",
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9949",
+   "first_law": "lei-2025-06667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-15",
+     "source_url": "https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9949/6667.pdf",
+     "sha256": "e9490836dd9b26448d8dbd0e4df50e3c10c1afeb9e3d0d146d8029dc5817fd57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9949/6667.pdf\n---\n# LEI MUNICIPAL Nº 6.667 Projeto de Lei nº 145/2025 de autoria do Vereador Luciano de Souza Portes Denomina-se Mário José Antunes o escadão localizado na Avenida Santa Rosa, Bairro Jardim Belmonte.\nO PREFEITO DO MUNICÍPIO DE VOLTA REDONDA Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9949/6667.pdf\n---\nArt. 1º Denomina de Mário José Antunes o escadão localizado na Avenida Santa Rosa, Bairro Jardim Belmonte.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9949/6667.pdf\n---\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 15 de setembro de 2025.\n"
+      }
+     },
+     "note": "Text-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9949/6667.pdf. As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.667, de 15 de setembro de 2025; dated by its date (SAPL records no publication date). Read by OCR from the scanned PDF (2 of 2 pages; mean word confidence 90.4); OCR text may differ from the printed copy in single characters. Spot-check: 3 paragraphs read again by a second setting (tessdata_fast, --psm 6) agree 100.00% character for character (lowest 100.00%)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06599",
+   "short": "Lei 6599/2025",
+   "title": "Lei nº 6.599, de 28 de abril de 2025",
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9789",
+   "first_law": "lei-2025-06599",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-28",
+     "source_url": "https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9789/6599.pdf",
+     "sha256": "b1f3932adf7677ef5f00d4f433d038593f7b61ee8200744cbac31b057a1d4d67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9789/6599.pdf\n---\n# LEI MUNICIPAL Nº 6.599 Projeto de Lei nº 114/2024 de autoria do Vereador José Onofre da Silva Denomina \"Servidão Ademir Garcia - Bico Doce\", que liga a Rua 6 à Rua 6 B, entre o nº 679 e nº 719, Bairro Belo Horizonte.\nO PREFEITO DO MUNICÍPIO DE VOLTA REDONDA Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9789/6599.pdf\n---\nArt. 1º Denomina Servidão Ademir Garcia - Bico Doce, que liga a Rua 6 à Rua 6 B. entre o nº 679 e nº 719, Bairro Belo Horizonte.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9789/6599.pdf\n---\nArt. 2º O Poder Público Municipal providenciará placa indicativa da servidão oficializada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9789/6599.pdf\n---\nArt. 3º Esta Lei entra em vigor na sua data de publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9789/6599.pdf\n---\nArt. 4º Revogam-se as disposições em contrário.\nVolta Redenda, 28 de abril de 2025.\nA ANTONIO FRANCISCO NETO Prefeito Municipal DEx/pfs.\nCÂMARA MUNICIPAL DE VOLTA REDOND, Divisão de Documentação e Arquivo LEI Nº FLS EESTI OB são. 488 VREMDESTAQUE intuisaâmnidadessa 29 de abril de 2025 - Edição Nº 2191 1 GABINETEDO PREFEITO LEI MUNICIPAL Nº 6.599 Projeto de Lei nº 114/2024 de autoria do Vereador José Onofre da Silva Denomina \"Servidão Ademir Garcia- Bico Doce\", que liga a Rua 6 à Rua 6 B, entre onº 679 e nº 719, Bairro Belo Horizonte.\nO PREFEITO DO MUNICÍPIO DE VOLTA REDONDA Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\nArt. 1º Denomina Servidão Ademir Garcia - Bico Doce, que liga a Rua 8 á Rua 6 B, entre o nº 679 e nº 719, Bairro Belo Horizonte.\nArt. 2º O Poder Público Municipal providenciará placa indicativa da servidão oficializada.\nArt. 3º Esta Lei entra em vigor na sua data de publicação.\nArt. 4º Revogam-se as disposições em contrário.\nVolta Redonda, 28 de abril de 2025.\n"
+      }
+     },
+     "note": "Text-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9789/6599.pdf. As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.599, de 28 de abril de 2025; dated by its date (SAPL records no publication date). Read by OCR from the scanned PDF (2 of 2 pages; mean word confidence 86.0); OCR text may differ from the printed copy in single characters. Spot-check: 3 paragraphs read again by a second setting (tessdata_fast, --psm 6) agree 99.65% character for character (lowest 99.22%)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06595",
+   "short": "Lei 6595/2025",
+   "title": "Lei nº 6.595, de 25 de abril de 2025",
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9785",
+   "first_law": "lei-2025-06595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-25",
+     "source_url": "https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9785/6595.pdf",
+     "sha256": "2dd9b854e9335a69dc5f260b540ef14cda1ebe903f69c7a90aa941631eacdb9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9785/6595.pdf\n---\n# LEI MUNICIPAL Nº 6.595 Projeto de Lei capeado pela Mensagem nº 027/2025 de autoria do Prefeito Municipal Antonio Francisco Neto Cria novas cadeiras de segmentos culturais no Conselho Municipal de Política Cultural do Município de Volta Redonda.\nO PREFEITO DO MUNICÍPIO DE VOLTA REDONDA Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9785/6595.pdf\n---\nArt. 1º Fica incluído no inciso I e II do artigo 4º da Lei Municipal nº 5.078/2014, a seguinte redação:\n\"1 - 09 (nove) membros titulares e seus respectivos suplentes, representantes do Poder Público Municipal, assim discriminados:\nLo] 2) 01 (um) membro da Secretaria Municipal da Juventude - SEJUYV;\nh) 01 (um) membro da Secretaria Municipal de Assistência e Prevenção às Drogas - SEMAPRED;\ni) 01 (um) membro da Secretaria de Segurança Alimentar e Nutricional - SESAN;\nH - 13 (treze) membros titulares e seus respectivos suplentes, representantes da sociedade civil, assim discriminados:\nDOI (um) representante de Audiovisual;\nk) 01 (um) representante de Cultura Nerd:\n1) 01 (um) representante de Gestão e Produção Cultural;\nm) 01 (um) representante de Economia Solidária; \"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9785/6595.pdf\n---\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 25 de abril de 2025.\nTONIO FRANCISCO NETO DEx/jpd.\nCÂMARA MUNICIPAL DE VOLTA REDONDA.\nTE de Documentação e Arquivo EIS ADA For. Q0% VREMDESTAQUE 29 de abril de 2025 - Edição Nº 2191 1% GABINETEDO PREFEITO LEI MUNICIPAL Nº 6.595 Projeto de Lei capeado pela Mensagem nº 027/2025 de autoria do Prefeito Municipal Antonio Francisco Neto Cria novas cadeiras de segmentos culturais no Conselho Municipal de Política Cultural do Município de Volta Redonda.\nO PREFEITO DO MUNICÍPIO DE VOLTA REDONDA Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\nArt. 1º Fica incluído no inciso | e Il do artigo 4º da Lei Municipal nº 5.078/2014, a seguinte redação:\n*1-- 08 (nove) membros titulares e seus respectivos suplentes, representantes do Poder Público Municipal, assim discrimi-nados Lo) 9) 01 (um) membro da Secretaria Municipal da Juventude - SEJUV,\nh) 01 (um) membro da Secretaria Municipal de Assistência e Prevenção às Drogas - SEMAPRED;\n1) 01 (um) membro da Secretaria de Segurança Alimentar e Nutricional- SESAN;\n11-13 (treze) membros titulares e seus respectivos suplentes, representantes da sociedade civil, assim discriminados:\nL.) 1) 01 (um) representante de Audiovisual;\nk) 01 (um) representante de Cultura Nerd;\n1) 01 (um) representante de Gestão e Produção Cultural;\nm) 01 (um) representante de Economia Solidária;\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 25 de abril de 2025.\n"
+      }
+     },
+     "note": "Text-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9785/6595.pdf. As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.595, de 25 de abril de 2025; dated by its date (SAPL records no publication date). Read by OCR from the scanned PDF (2 of 2 pages; mean word confidence 91.4); OCR text may differ from the printed copy in single characters. Spot-check: 3 paragraphs read again by a second setting (tessdata_fast, --psm 6) agree 99.44% character for character (lowest 98.18%)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06550",
+   "short": "Lei 6550/2025",
+   "title": "Lei nº 6.550, de 19 de fevereiro de 2025",
+   "url": "https://sapl.voltaredonda.rj.leg.br/norma/9716",
+   "first_law": "lei-2025-06550",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-19",
+     "source_url": "https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9716/lei_6550_2025.pdf",
+     "sha256": "719fbadb34ab729aea5f9fb0cf8a89e16cd3627411c2d6d9542b69d7f6bc22da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9716/lei_6550_2025.pdf\n---\n# LEI MUNICIPAL Nº 6.550 Projeto de Lei capeado pela Mensagem nº 002/2025 de autoria do Prefeito Municipal Antonio Francisco Neto Altera a Lei Municipal nº 1.412/76.\nO PREFEITO DO MUNICÍPIO DE VOLTA REDONDA Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9716/lei_6550_2025.pdf\n---\nArt. 1º Altera o $ 1º do artigo 19 da Lei Municipal nº 1.412/76 que passa a vigorar com a seguinte redação:\n\"S 1º - Para cada moradia ou unidade de hospedagem de motel, Flat/Apart-Hotel, haverá uma vaga, seja em edificação de tipo unifamiliar, multifamiliar ou de uso misto. '\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "---\nText-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9716/lei_6550_2025.pdf\n---\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nVolta Redonda, 19 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "Text-source: OCR (Tesseract 5.4.0, por) of the official scan https://sapl.voltaredonda.rj.leg.br/media/sapl/public/normajuridica/2025/9716/lei_6550_2025.pdf. As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.550, de 19 de fevereiro de 2025; dated by its date (SAPL records no publication date). Read by OCR from the scanned PDF (1 of 1 pages; mean word confidence 94.7); OCR text may differ from the printed copy in single characters. Spot-check: 3 paragraphs read again by a second setting (tessdata_fast, --psm 6) agree 100.00% character for character (lowest 100.00%)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article.",
+  "40-ocr-001: 6 municipal laws read by OCR from the scanned PDFs the Câmara's SAPL holds (Alan's decision D8, 2026-11-02: OCR is allowed for official scans whose terms allow reuse, marked as OCR and spot-checked). Reader: Tesseract 5.4.0, language model \"por\" (tessdata_best), --psm 3, pages rendered at 300 dpi; the city's laws.py rules (heading, articles, closing date line, alteration notes, vigência, dates, furniture and page numbers) apply unchanged. Every file of an OCR'd law starts with a front-matter line \"Text-source: OCR (...) of the official scan <url>\", and its commit message says the same. Spot-check (instead of the letters check with a second PDF reader, which needs a text layer): for every law in the part, 3 paragraphs drawn at random are cut out of the scan and read again with a different setting (tessdata_fast, --psm 6); a law with any paragraph under 98% character agreement is left out. Also left out: a law with any paragraph holding 3 or more OCR-noise tokens (stamps, signatures or marks read as text; indonesia-provinces/ocr_noise.py), or with a publication stamp (\"PREF. MUN.\", \"Publicado no DOM\") read into its text. Agreement in this part: lowest law 99.44%, mean 99.77%. OCR can misread single characters; for anything that matters, read the scan."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL.",
+  "Where a PDF is a scan, its words are read by Tesseract OCR, not by a language model."
+ ]
+}
